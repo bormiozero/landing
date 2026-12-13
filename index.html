@@ -62,12 +62,12 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 .avatar{width:104px;height:104px;border-radius:26px;display:block;box-shadow:0 0 0 1px var(--line),0 18px 50px -10px rgba(25,240,255,.55)}
 .logo{width:min(78%,330px);height:auto;margin:clamp(20px,6vh,56px) 0 10px;display:block;filter:drop-shadow(0 6px 28px rgba(25,240,255,.3))}
 .dates{width:min(100%,480px);height:auto;display:block;margin:0 0 28px}
-.led{width:min(100%,440px);height:40px;margin:2px 0 14px;border-radius:12px;position:relative;overflow:hidden;background:radial-gradient(circle,rgba(25,240,255,.1) 1px,transparent 1.3px) 0 0/3px 3px,#01030a;border:1px solid rgba(25,240,255,.28);box-shadow:inset 0 0 16px 4px rgba(0,0,0,.9),0 0 24px rgba(25,240,255,.18)}
+.led{width:min(100%,440px);height:50px;margin:2px 0 14px;border-radius:12px;position:relative;overflow:hidden;background:radial-gradient(circle,rgba(70,120,255,.13) 1px,transparent 1.3px) 0 0/3px 3px,#01030a;border:1px solid rgba(60,110,255,.4);box-shadow:inset 0 0 16px 4px rgba(0,0,0,.9),0 0 26px rgba(1,80,234,.35)}
 .led::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#01030a,rgba(1,3,10,0) 12%,rgba(1,3,10,0) 88%,#01030a);pointer-events:none}
 .led-track{display:flex;width:max-content;animation:ledscroll 26s linear infinite}
-.led-track span{display:flex;align-items:center;white-space:nowrap;font:900 23px/40px FKG,sans-serif;letter-spacing:.09em;color:#9ffbff;text-shadow:0 0 4px #19f0ff,0 0 12px rgba(25,240,255,.8);-webkit-mask:radial-gradient(circle,#000 1.05px,transparent 1.35px) 0 0/3px 3px;mask:radial-gradient(circle,#000 1.05px,transparent 1.35px) 0 0/3px 3px}
-.led-track b{display:inline-block;width:9px;height:9px;margin:0 22px;background:#ff6fd8;box-shadow:0 0 10px #ff6fd8;transform:rotate(45deg)}
-.led-track em{font:900 22px/40px Arial,Helvetica,sans-serif;font-style:normal;margin:0 .3em}
+.led-track span{display:flex;align-items:center;white-space:nowrap;font:900 30px/50px FKG,sans-serif;letter-spacing:.09em;color:#fff;text-shadow:0 0 4px #5b8cff,0 0 12px rgba(1,80,234,.95),0 0 22px rgba(1,80,234,.6);-webkit-mask:radial-gradient(circle,#000 1.05px,transparent 1.35px) 0 0/3px 3px;mask:radial-gradient(circle,#000 1.05px,transparent 1.35px) 0 0/3px 3px}
+.led-track b{display:inline-block;width:11px;height:11px;margin:0 26px;background:#2f6bff;box-shadow:0 0 12px #2f6bff;transform:rotate(45deg)}
+.led-track em{font:900 29px/50px Arial,Helvetica,sans-serif;font-style:normal;margin:0 .3em}
 @keyframes ledscroll{to{transform:translateX(-50%)}}
 .tag{margin:4px 0 14px;color:#fff;font-size:clamp(18px,5vw,22px);line-height:1.2;text-align:center}
 </style>
@@ -75,7 +75,7 @@ body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;bac
 <div class="fx" aria-hidden="true"><i class="flash"></i><i class="flash edge"></i></div>
 <main class="page">
   <img class="logo" src="assets/img/logo-bormio-zero27.png" alt="Bormio Zero27" width="300" height="134">
-  <div class="led" role="img" aria-label="Line up: Flaco G, Pekka, Edmmaro, District, Twolate, Merk &amp; Kremont, Marnik"><div class="led-track"><span>FLACO G<b></b>PEKKA<b></b>EDMMARO<b></b>DISTRICT<b></b>TWOLATE<b></b>MERK <em>&amp;</em> KREMONT<b></b>MARNIK<b></b></span><span>FLACO G<b></b>PEKKA<b></b>EDMMARO<b></b>DISTRICT<b></b>TWOLATE<b></b>MERK <em>&amp;</em> KREMONT<b></b>MARNIK<b></b></span></div></div>
+  <div class="led" role="img" aria-label="Line up: Flaco G, Pekka, Edmmaro, Damn, Twolate, Merk &amp; Kremont, Marnik"><div class="led-track"><span>FLACO G<b></b>PEKKA<b></b>EDMMARO<b></b>DAMN<b></b>TWOLATE<b></b>MERK <em>&amp;</em> KREMONT<b></b>MARNIK<b></b></span><span>FLACO G<b></b>PEKKA<b></b>EDMMARO<b></b>DAMN<b></b>TWOLATE<b></b>MERK <em>&amp;</em> KREMONT<b></b>MARNIK<b></b></span></div></div>
   <p class="tag" id="tag">Pentagono Center, Bormio (SO)</p>
   <img class="dates" src="assets/img/date.png" alt="30.12, 31.12, 01.01, 02.01" width="1400" height="80">
 <style>
@@ -132,7 +132,7 @@ const LINKS = {
   biglietti: [
     { nome: "Day One", img: "assets/img/day-one.jpg", data: "30.12", lineup: "Flaco G", url: "https://www.ticketsms.it/event/Bormio-Zero27-Day-1-Bormio-Pentagono-30-12-2026" },
     { nome: "Day Two", img: "assets/img/day-two.jpg", data: "31.12", lineup: "Pekka + Edmmaro", url: "https://www.ticketsms.it/event/Bormio-Zero27-Day-2-Bormio-Pentagono-31-12-2026" },
-    { nome: "Day Three", img: "assets/img/day-three.jpg", data: "01.01", lineup: "District + Twolate", url: "https://www.ticketsms.it/event/Bormio-Zero27-Day-3-Bormio-Pentagono-01-01-2027" },
+    { nome: "Day Three", img: "assets/img/day-three.jpg", data: "01.01", lineup: "Damn + Twolate", url: "https://www.ticketsms.it/event/Bormio-Zero27-Day-3-Bormio-Pentagono-01-01-2027" },
     { nome: "Day Four", img: "assets/img/day-four.jpg", data: "02.01", lineup: "Merk & Kremont + Marnik", url: "https://www.ticketsms.it/event/Bormio-Zero27-Day-4-Bormio-Pentagono-02-01-2027" },
   ],
   areaVip: { url: "/areavip/" },
